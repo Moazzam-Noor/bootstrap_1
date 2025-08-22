@@ -1,0 +1,26 @@
+.myclass{
+    background-color: rgb(100, 203, 219);
+    padding: 15px;
+    margin-top: 10px;
+}
+.card1{
+    padding: 15px;
+}
+.myclass h1{
+    text-decoration: underline;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-style: oblique;
+}
+.card1 img{
+    border-radius: 20px;
+}
+.card1 p{
+    font-size: x-large;
+    font-weight: bold;
+    font-family: Georgia, Times, 'Times New Roman', serif;
+    font-style: italic;
+}
+.card1 p:hover{
+    text-decoration: underline;
+}
